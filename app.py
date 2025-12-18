@@ -11,7 +11,7 @@ if input_csv is not None:
         columns = sl.multiselect("Columns", data.columns, default=list(data.columns))  # Ensure default is a list
         rolling_average = sl.toggle("Rolling Average")
 
-#select the subset of columns the user wants to see.
+    #select the subset of columns the user wants to see.
     if columns:
         data_subset = data[columns]
     else:
@@ -47,6 +47,8 @@ if input_csv is not None:
         elif not columns:
             sl.info("Please select at least one column to display data.")
 
+
+#Work in progress attempt to remove element "deploy" from menu bar
 sl.markdown("""
     <style>
         .reportview-containerzz {
